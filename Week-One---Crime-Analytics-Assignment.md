@@ -11,4 +11,5 @@ Assumptions and Clarifications:
 2. I am using Burglary/Theft/Robbery and Assault/Homicide as the incident types to indicate safety
 3. I am using "Police Beats" to indicate where the crime took place 
 
- 
+Alright, lets look at the best and the worst. 
+
